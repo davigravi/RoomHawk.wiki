@@ -25,3 +25,6 @@
 | number_rooms       | integer    | not null              |
 | max_guest      | integer  | not null              |
 | has_wifi      | boolean  | not null              |
+| has_ac       | boolean    | not null              |
+| has_free_parking      | boolean  | not null              |
+| price_per_night      | integer  | not null              |
