@@ -1,1 +1,27 @@
 # Database Schema
+
+## Users
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| username       | string    | not null, unique      |
+| email          | string    | not null, unique      |
+| hashedPassword | string    | not null              |
+| firstName      | string    | not null              |
+| lastName       | string    | not null              |
+| createdAt      | datetime  | not null              |
+| updatedAt      | datetime  | not null              |
+
+## Room
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| userId         | integer   | foreign key, unique   |
+| name          | string    | not null     |
+| cityId |integer    | foreign key, not null              |
+| description      | string    | not null              |
+| number_rooms       | integer    | not null              |
+| max_guest      | integer  | not null              |
+| has_wifi      | boolean  | not null              |
