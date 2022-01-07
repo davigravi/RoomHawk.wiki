@@ -18,13 +18,49 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
-| userId         | integer   | foreign key, unique   |
-| name          | string    | not null     |
-| cityId |integer    | foreign key, not null              |
-| description      | string    | not null              |
-| number_rooms       | integer    | not null              |
-| max_guest      | integer  | not null              |
-| has_wifi      | boolean  | not null              |
-| has_ac       | boolean    | not null              |
-| has_free_parking      | boolean  | not null              |
-| price_per_night      | integer  | not null              |
+| userId         | integer   | foreign key, not null |
+| name           | string    | not null              |
+| cityId         |integer    | foreign key, not null |
+| description    | string    | not null              |
+| number_rooms   | integer   | not null              |
+| max_guest      | integer   | not null              |
+| has_wifi       | boolean   | not null              |
+| has_ac         | boolean   | not null              |
+| has_free_parking | boolean  | not null              |
+| price_per_night  | integer  | not null              |
+
+## Reservations
+
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | primary key, not null |
+| userId          | integer   | foreign key, not null |
+| roomId          | integer   | foreign key, not null |
+| start_date      |datetime   |  not null             |
+| end_date        | datetime  | not null              |
+| total_price     | integer   | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+
+## City
+
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | primary key, not null |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+| name            | string    |  not null, unique     |
+| stateId         | integer   | foreign key, not null | 
+
+
+
+
+## State
+
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | primary key, not null |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+| name            | string    |  not null, unique     |
