@@ -29,7 +29,7 @@
 | has_free_parking | boolean  | not null              |
 | price_per_night  | integer  | not null              |
 
-`userId` references `Users` table
+****`userId` references `Users` table
 ## Reservations
 
 | column name     | data type | details               |
