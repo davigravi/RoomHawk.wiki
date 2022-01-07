@@ -29,7 +29,9 @@
 | has_free_parking | boolean  | not null              |
 | price_per_night  | integer  | not null              |
 
-****`userId` references `Users` table
+* `userId` references `Users` table
+* `cityId` references `City` table
+
 ## Reservations
 
 | column name     | data type | details               |
@@ -43,7 +45,8 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-
+* `userId` references `User` table
+* `roomId` references `Room` table
 
 ## City
 
@@ -55,6 +58,7 @@
 | name            | string    |  not null             |
 | stateId         | integer   | foreign key, not null | 
 
+* `stateId` references `State` table
 
 
 
