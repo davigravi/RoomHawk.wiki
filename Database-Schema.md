@@ -29,6 +29,7 @@
 | has_free_parking | boolean  | not null              |
 | price_per_night  | integer  | not null              |
 
+`userId` references `Users` table
 ## Reservations
 
 | column name     | data type | details               |
@@ -43,6 +44,7 @@
 | updated_at      | datetime  | not null              |
 
 
+
 ## City
 
 | column name     | data type | details               |
@@ -50,7 +52,7 @@
 | id              | integer   | primary key, not null |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
-| name            | string    |  not null, unique     |
+| name            | string    |  not null             |
 | stateId         | integer   | foreign key, not null | 
 
 
@@ -63,4 +65,4 @@
 | id              | integer   | primary key, not null |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
-| name            | string    |  not null, unique     |
+| name            | string    |  not null             |
