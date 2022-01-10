@@ -32,7 +32,6 @@
 | state            | string    |  not null             |
 
 * `userId` references `Users` table
-* `cityId` references `City` table
 
 ## Reservations
 
