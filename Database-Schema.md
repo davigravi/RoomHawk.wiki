@@ -29,6 +29,9 @@
 | price_per_night  | integer  | not null              |
 | city           | string    |  not null             |
 | state            | string    |  not null             |
+| link           | text    |  not null             |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
 
 * `userId` references `Users` table
 
