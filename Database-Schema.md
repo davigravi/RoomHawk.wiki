@@ -13,7 +13,7 @@
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
-## Room
+## Rooms
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
