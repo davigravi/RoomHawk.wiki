@@ -28,6 +28,8 @@
 | has_ac         | boolean   | not null              |
 | has_free_parking | boolean  | not null              |
 | price_per_night  | integer  | not null              |
+| city           | string    |  not null             |
+| state            | string    |  not null             |
 
 * `userId` references `Users` table
 * `cityId` references `City` table
@@ -48,25 +50,4 @@
 * `userId` references `User` table
 * `roomId` references `Room` table
 
-## City
 
-| column name     | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | primary key, not null |
-| created_at      | datetime  | not null              |
-| updated_at      | datetime  | not null              |
-| name            | string    |  not null             |
-| stateId         | integer   | foreign key, not null | 
-
-* `stateId` references `State` table
-
-
-
-## State
-
-| column name     | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | primary key, not null |
-| created_at      | datetime  | not null              |
-| updated_at      | datetime  | not null              |
-| name            | string    |  not null             |
