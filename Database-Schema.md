@@ -20,7 +20,6 @@
 | id             | integer   | primary key, not null |
 | userId         | integer   | foreign key, not null |
 | name           | string    | not null              |
-| cityId         |integer    | foreign key, not null |
 | description    | string    | not null              |
 | number_rooms   | integer   | not null              |
 | max_guest      | integer   | not null              |
