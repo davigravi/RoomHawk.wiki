@@ -1,6 +1,6 @@
 Welcome to the react-project wiki!
 
-##Pages
+## Pages
 
 ***
 
